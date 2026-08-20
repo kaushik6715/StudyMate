@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Intelligent RAG-powered educational chatbot for students to upload study materials (PDF, DOCX, PPTX, TXT), search semantically, generate interactive quizzes, summaries, study sessions, and exam-mode questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
